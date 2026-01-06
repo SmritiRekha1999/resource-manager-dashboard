@@ -9,12 +9,14 @@
     min-height: 100vh;
     background-color: #ffffff;
     border-right: 1px solid #e5e7eb;
+   position: fixed;
 }
 
 /* main content */
 .main-content {
     flex-grow: 1;
     background-color: #f8f9fa;
+    margin-inline-start: 14em;
 }
 
 /*sidebar-navigation */
